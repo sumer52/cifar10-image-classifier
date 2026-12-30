@@ -1,5 +1,14 @@
 # CIFAR-10 Image Classification with Transfer Learning
 
+## Portfolio overview and current scope
+
+[Project case study](https://sumer-ai-engineering-lab.vercel.app/projects/cifar10/) · [Developer portfolio](https://sumer-ai-engineering-lab.vercel.app/)
+
+**Documented stack:** Python, PyTorch, torchvision, ResNet18, NumPy, pandas, Matplotlib and scikit-learn.
+
+**Status:** Documented educational transfer-learning experiment; no hosted inference claimed. This documentation refresh does not constitute a new deployment or fresh end-to-end validation.
+
+
 ## Overview
 A reproducible PyTorch project that adapts an ImageNet-pretrained ResNet18 to classify CIFAR-10 images. It includes a leakage-safe data pipeline, augmentation, training/validation, best-checkpoint saving, evaluation, inference, a runnable notebook, and responsible-AI documentation.
 
@@ -114,7 +123,7 @@ CIFAR-10 resolution is low; resizing does not add detail. The reported run used 
 Stratified split auditing, stronger calibration, systematic hyperparameter tuning, cross-validation, gradual unfreezing, EfficientNet/MobileNet comparison, and deployment tests on out-of-distribution images.
 
 ## Model Hosting
-`best_model.pth` is ignored by Git. If it is too large, upload it to Google Drive, set sharing to “Anyone with the link,” and replace **MODEL_URL_TO_BE_ADDED_AFTER_UPLOAD** here: `MODEL_URL_TO_BE_ADDED_AFTER_UPLOAD`.
+`best_model.pth` is ignored by Git. Recreate the checkpoint using the documented training instructions. No verified hosted checkpoint is linked.
 
 ## Author
 The King — Alfido Tech Internship Task 2.
