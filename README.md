@@ -1,12 +1,20 @@
 # CIFAR-10 Image Classification with Transfer Learning
 
-## Portfolio overview and current scope
+A PyTorch transfer-learning project adapting an ImageNet-pretrained ResNet18 to ten-class CIFAR-10 image classification.
 
 [Project case study](https://sumer-ai-engineering-lab.vercel.app/projects/cifar10/) · [Developer portfolio](https://sumer-ai-engineering-lab.vercel.app/)
 
-**Documented stack:** Python, PyTorch, torchvision, ResNet18, NumPy, pandas, Matplotlib and scikit-learn.
+## Project snapshot
 
-**Status:** Documented educational transfer-learning experiment; no hosted inference claimed. This documentation refresh does not constitute a new deployment or fresh end-to-end validation.
+| Area | Overview |
+| --- | --- |
+| **Engineering focus** | Deterministic train/validation/test handling, data augmentation, checkpointing, documented evaluation and single-image inference. |
+| **Technology stack** | Python, PyTorch, torchvision, ResNet18, NumPy, pandas, Matplotlib and scikit-learn. |
+| **Current scope** | Educational computer-vision experiment; results are documented in the repository and no hosted inference service is claimed. |
+
+**Explore the repository:** [Source code](src/) · [Notebook](notebooks/) · [Recorded results](results/) · [Report](REPORT.md)
+
+> Documentation and source manifest review only. Existing test results and deployment links are historical evidence; no new runtime verification or production promotion is implied.
 
 
 ## Overview
